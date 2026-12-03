@@ -41,6 +41,7 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 [EDM.EX.3.DRAWING.pdf](https://github.com/user-attachments/files/35776373/EDM.EX.3.DRAWING.pdf)
+<img width="1085" height="771" alt="image" src="https://github.com/user-attachments/assets/13549853-dfd6-4eda-b043-746f57215a98" />
 
 
 ## RESULT:
